@@ -1,0 +1,140 @@
+#usda 1.0
+(
+    defaultPrim = "Sofa"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+def Xform "Sofa"
+{
+
+    def Mesh "Sitzbasis" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(-1.10000, 0.14000, -0.44000), (1.10000, 0.14000, -0.44000), (1.10000, 0.42000, -0.44000), (-1.10000, 0.42000, -0.44000), (-1.10000, 0.14000, 0.44000), (1.10000, 0.14000, 0.44000), (1.10000, 0.42000, 0.44000), (-1.10000, 0.42000, 0.44000)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.550, 0.500, 0.430)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Sitzkissen_links" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(-1.04000, 0.40000, -0.35000), (-0.02000, 0.40000, -0.35000), (-0.02000, 0.56000, -0.35000), (-1.04000, 0.56000, -0.35000), (-1.04000, 0.40000, 0.43000), (-0.02000, 0.40000, 0.43000), (-0.02000, 0.56000, 0.43000), (-1.04000, 0.56000, 0.43000)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.780, 0.730, 0.650)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Sitzkissen_rechts" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(0.02000, 0.40000, -0.35000), (1.04000, 0.40000, -0.35000), (1.04000, 0.56000, -0.35000), (0.02000, 0.56000, -0.35000), (0.02000, 0.40000, 0.43000), (1.04000, 0.40000, 0.43000), (1.04000, 0.56000, 0.43000), (0.02000, 0.56000, 0.43000)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.780, 0.730, 0.650)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Ruecken" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(-1.06000, 0.32000, -0.44000), (1.06000, 0.32000, -0.44000), (1.06000, 0.94000, -0.44000), (-1.06000, 0.94000, -0.44000), (-1.06000, 0.32000, -0.24000), (1.06000, 0.32000, -0.24000), (1.06000, 0.94000, -0.24000), (-1.06000, 0.94000, -0.24000)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.660, 0.610, 0.540)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Armlehne_links" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(-1.10000, 0.19000, -0.44000), (-0.88000, 0.19000, -0.44000), (-0.88000, 0.77000, -0.44000), (-1.10000, 0.77000, -0.44000), (-1.10000, 0.19000, 0.44000), (-0.88000, 0.19000, 0.44000), (-0.88000, 0.77000, 0.44000), (-1.10000, 0.77000, 0.44000)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.660, 0.610, 0.540)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Armlehne_rechts" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(0.88000, 0.19000, -0.44000), (1.10000, 0.19000, -0.44000), (1.10000, 0.77000, -0.44000), (0.88000, 0.77000, -0.44000), (0.88000, 0.19000, 0.44000), (1.10000, 0.19000, 0.44000), (1.10000, 0.77000, 0.44000), (0.88000, 0.77000, 0.44000)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.660, 0.610, 0.540)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Fuss_0_0" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(-0.85500, 0.00000, -0.33500), (-0.78500, 0.00000, -0.33500), (-0.78500, 0.18000, -0.33500), (-0.85500, 0.18000, -0.33500), (-0.85500, 0.00000, -0.26500), (-0.78500, 0.00000, -0.26500), (-0.78500, 0.18000, -0.26500), (-0.85500, 0.18000, -0.26500)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.290, 0.250, 0.220)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Fuss_0_1" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(-0.85500, 0.00000, 0.26500), (-0.78500, 0.00000, 0.26500), (-0.78500, 0.18000, 0.26500), (-0.85500, 0.18000, 0.26500), (-0.85500, 0.00000, 0.33500), (-0.78500, 0.00000, 0.33500), (-0.78500, 0.18000, 0.33500), (-0.85500, 0.18000, 0.33500)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.290, 0.250, 0.220)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Fuss_1_0" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(0.78500, 0.00000, -0.33500), (0.85500, 0.00000, -0.33500), (0.85500, 0.18000, -0.33500), (0.78500, 0.18000, -0.33500), (0.78500, 0.00000, -0.26500), (0.85500, 0.00000, -0.26500), (0.85500, 0.18000, -0.26500), (0.78500, 0.18000, -0.26500)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.290, 0.250, 0.220)] (
+            interpolation = "constant"
+        )
+    }
+
+    def Mesh "Fuss_1_1" (
+        prepend apiSchemas = ["MaterialBindingAPI"]
+    )
+    {
+        point3f[] points = [(0.78500, 0.00000, 0.26500), (0.85500, 0.00000, 0.26500), (0.85500, 0.18000, 0.26500), (0.78500, 0.18000, 0.26500), (0.78500, 0.00000, 0.33500), (0.85500, 0.00000, 0.33500), (0.85500, 0.18000, 0.33500), (0.78500, 0.18000, 0.33500)]
+        int[] faceVertexCounts = [4, 4, 4, 4, 4, 4]
+        int[] faceVertexIndices = [0, 1, 2, 3, 4, 7, 6, 5, 0, 4, 5, 1, 1, 5, 6, 2, 2, 6, 7, 3, 3, 7, 4, 0]
+        uniform token subdivisionScheme = "none"
+        color3f[] primvars:displayColor = [(0.290, 0.250, 0.220)] (
+            interpolation = "constant"
+        )
+    }
+
+}

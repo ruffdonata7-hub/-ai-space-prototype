@@ -1,0 +1,29 @@
+[
+  {
+    "id": "SOFA-001",
+    "merchant": "Testanbieter A",
+    "price": 899,
+    "delivery": "5–7 Werktage",
+    "availability": "Beispiel: auf Lager",
+    "url": "#",
+    "note": "Demodaten – kein echtes Angebot"
+  },
+  {
+    "id": "SOFA-001",
+    "merchant": "Testanbieter B",
+    "price": 949,
+    "delivery": "2–3 Wochen",
+    "availability": "Beispiel: bestellbar",
+    "url": "#",
+    "note": "Demodaten – kein echtes Angebot"
+  },
+  {
+    "id": "SOFA-001",
+    "merchant": "Testanbieter C",
+    "price": 829,
+    "delivery": "Liefertermin auf Anfrage",
+    "availability": "Beispiel: begrenzter Bestand",
+    "url": "#",
+    "note": "Demodaten – kein echtes Angebot"
+  }
+]

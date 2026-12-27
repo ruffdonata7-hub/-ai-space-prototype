@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI SPACE – Sofa-Test</title>
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<style>
+:root{--ink:#282720;--muted:#77766f;--cream:#f4f0e8;--card:#fffdf9;--line:#e4ded2;--accent:#a75c3c}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{padding:22px 18px 14px;max-width:980px;margin:auto}h1{font-size:27px;margin:0 0 4px;letter-spacing:-.7px}header p{margin:0;color:var(--muted);font-size:14px}
+main{max-width:980px;margin:auto;padding:0 14px 36px;display:grid;grid-template-columns:1.15fr .85fr;gap:14px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.viewer{padding:12px}model-viewer{width:100%;height:390px;background:linear-gradient(#eee9df,#faf8f3);border-radius:12px;--poster-color:transparent}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button,.button{border:0;border-radius:12px;padding:12px 14px;background:#282720;color:white;font-weight:650;font-size:14px;text-decoration:none;cursor:pointer}
+button.secondary{background:#eee9df;color:var(--ink)}button:active{transform:scale(.99)}
+.info{padding:18px}.eyebrow{text-transform:uppercase;letter-spacing:1.3px;font-size:10px;color:var(--muted);font-weight:700}
+h2{font-size:20px;margin:5px 0 3px}.sub{color:var(--muted);font-size:13px;margin:0 0 16px}
+.pill{display:inline-block;padding:5px 9px;border-radius:20px;background:#f0e8df;color:#80513d;font-size:11px;font-weight:700}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:14px 0}
+.spec{background:#f5f1ea;border-radius:10px;padding:9px}.spec b{display:block;font-size:14px}.spec span{font-size:10px;color:var(--muted)}
+.offer{border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.offer strong{font-size:17px}.offer small{display:block;color:var(--muted);font-size:11px}.offer .price{text-align:right;white-space:nowrap}
+.notice{background:#fff3d8;border:1px solid #ecd7a8;border-radius:12px;padding:11px 12px;font-size:12px;color:#6b5425;margin-top:12px}
+.footer{max-width:980px;margin:0 auto;padding:0 18px 28px;color:var(--muted);font-size:12px}
+@media(max-width:700px){main{grid-template-columns:1fr}.viewer model-viewer{height:340px}header{padding-top:18px}}
+</style>
+</head>
+<body>
+<header><h1>AI SPACE</h1><p>Product Bridge · erster technischer Test</p></header>
+<main>
+<section class="panel viewer">
+  <div class="eyebrow">3D-Produktansicht · Maßstab 1:1</div>
+  <model-viewer id="sofa" src="sofa_ai_space.glb" ios-src="sofa_ai_space.usdz"
+    alt="Ein einfaches, maßstäbliches 3D-Sofamodell" ar ar-modes="quick-look scene-viewer webxr"
+    camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1"
+    environment-image="neutral" auto-rotate>
+    <div slot="ar-prompt" style="position:absolute;bottom:12px;left:12px;right:12px;background:#282720;color:white;border-radius:10px;padding:10px;text-align:center;font-size:13px">Bewege dein iPhone, um eine Fläche zu finden.</div>
+  </model-viewer>
+  <div class="actions">
+    <button id="arBtn">In meinem Zimmer ansehen</button>
+    <button class="secondary" id="resetBtn">Ansicht zurücksetzen</button>
+  </div>
+</section>
+<section class="panel info">
+  <span class="pill">TESTPRODUKT · SOFA-001</span>
+  <h2>3-Sitzer Sofa</h2>
+  <p class="sub">Creme / Natur · vereinfachtes 3D-Demomodell</p>
+  <div class="specs">
+    <div class="spec"><b>220 cm</b><span>Breite</span></div>
+    <div class="spec"><b>95 cm</b><span>Tiefe</span></div>
+    <div class="spec"><b>82 cm</b><span>Höhe</span></div>
+  </div>
+  <div class="eyebrow">Vergleich von Händlerangeboten</div>
+  <div class="offer"><div><b>Testanbieter A</b><small>Beispiel: auf Lager · 5–7 Werktage</small></div><div class="price"><strong>899 €</strong><small>Demopreis</small></div></div>
+  <div class="offer"><div><b>Testanbieter B</b><small>Beispiel: bestellbar · 2–3 Wochen</small></div><div class="price"><strong>949 €</strong><small>Demopreis</small></div></div>
+  <div class="offer"><div><b>Testanbieter C</b><small>Beispiel: begrenzter Bestand</small></div><div class="price"><strong>829 €</strong><small>Demopreis</small></div></div>
+  <div class="notice"><b>Wichtig:</b> Händler, Preise, Verfügbarkeit und Lieferzeiten sind ausschließlich erfundene Testdaten. Es gibt noch keine echte Händleranbindung und keine Bestellfunktion.</div>
+</section>
+</main>
+<div class="footer">Prototyp zur Prüfung der Verbindung zwischen 3D-Geometrie und Handelsdaten. Das Sofa ist ein einfaches Blockmodell und noch kein realistisches Markenprodukt. AR Quick Look benötigt ein kompatibles iPhone/iOS und die lokale USDZ-Datei.</div>
+<script>
+const viewer=document.querySelector('#sofa');
+document.querySelector('#arBtn').addEventListener('click',()=>{ if(viewer.canActivateAR) viewer.activateAR(); else alert('AR ist in dieser Browser-/Geräteumgebung nicht verfügbar. Öffne diese Demo auf einem kompatiblen iPhone in Safari.'); });
+document.querySelector('#resetBtn').addEventListener('click',()=>{viewer.cameraOrbit='0deg 75deg 2.8m';viewer.fieldOfView='30deg';});
+</script>
+</body></html>
